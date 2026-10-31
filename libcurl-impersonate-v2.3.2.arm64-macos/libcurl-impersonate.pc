@@ -1,0 +1,12 @@
+prefix=${pcfiledir}
+libdir=${prefix}
+includedir=${prefix}/include
+
+Name: libcurl-impersonate
+Description: libcurl with browser impersonation support
+URL: https://github.com/lexiforest/curl-impersonate
+Version: 8.23.0-IMPERSONATE
+Libs: -L${libdir} -lcurl-impersonate
+Libs.private: -framework Security -framework CoreFoundation -framework CoreServices -lresolv -lc++ -licucore -liconv -lresolv -lm
+Cflags: -I${includedir}
+Cflags.private: -DCURL_STATICLIB
